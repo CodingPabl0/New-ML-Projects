@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data & Models (large files — use Git LFS or store externally)
+data/raw/
+data/processed/
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.onnx
+*.csv
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+config/secrets.yaml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & outputs
+logs/
+*.log
+outputs/
+runs/
+wandb/
+mlruns/
+
+# pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# mypy / ruff
+.mypy_cache/
+.ruff_cache/
